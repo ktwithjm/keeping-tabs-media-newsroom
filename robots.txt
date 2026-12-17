@@ -1,0 +1,6 @@
+# Keeping Tabs Media — robots.txt
+# Allows all crawlers. Deployed at https://ktwithjm.github.io/keeping-tabs-media-newsroom/ (see DEPLOY.md, step 5).
+User-agent: *
+Allow: /
+
+Sitemap: https://ktwithjm.github.io/keeping-tabs-media-newsroom/news-sitemap.xml
